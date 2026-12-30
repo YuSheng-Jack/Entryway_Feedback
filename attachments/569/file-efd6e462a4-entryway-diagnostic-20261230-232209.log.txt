@@ -1,0 +1,176 @@
+====================================================================
+Entryway Diagnostic Report (Auto-Sanitized)
+Generated At : 2026-12-30T15:22:16.965Z
+Privacy Note : Account tokens, API keys, cookies, domains, and public IPs are automatically redacted.
+====================================================================
+
+[1. Environment Summary]
+appVersion      : 1.0.8
+os              : win32 x64 (release=10.0.26200)
+osVersion       : Windows 11 Home China
+electron        : 43.4.0
+chrome          : 150.0.7871.224
+node            : 24.18.1
+isPackaged      : true
+displayHdr      : hdrEnabled=true, advancedColorSupported=true, sdrWhiteLevelNits=280, monitorName=HX270Q
+
+[2. Playback & Network Settings Summary]
+vo / hwdec      : vo=gpu-next, hardwareDecode=auto, d3d11Adapter=auto
+hdrPolicy       : hdrOutputMode=auto, toneMapping=auto, computePeak=auto, hdrSubtitleBrightness=100, sdrToHdr=false
+proxy           : proxyEnabled=false, proxyUrl=(none)
+externalMpv     : enabled=false, useSystemProxy=false, verifyTls=true, customMpvConf=false
+shaders         : anime4kPreset=off, customGlslCount=0
+audio           : channels=auto-safe, downmix=false, exclusive=false, streamSilence=false, passthrough=false (none)
+preload         : detailPreload=false, preloadNextEpisode=false
+servers         : 1 configured
+  - #1 type=emby active=true isLan=true version=4.10.2.0 url=http://[lan-host]:8095/
+
+[3. Active Host & Playback Snapshot]
+mpvHost         : running=true, ready=true, kernel=stable, vo=gpu-next, mpvVersion=mpv v0.42.0-248-g97f1d5071, generation=27, pendingRequests=0
+playback        : status=idle, routeKind=none, dynamicRange=none
+
+[4. Recent Playback & Routing Diagnostic Logs (52 entries)]
+[2026-12-30T14:35:19.386Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:35:35.551Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":4,"routes":["server-direct-stream","refreshable-static-direct","hls-compatible","emby-original-direct"],"payloadKinds":["file","file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"mkv","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:35:35.711Z] [INFO] [network] attempting candidate route | {"route":"server-direct-stream","index":0,"total":4,"url":"http://[lan-host]:8095/videos/90427/stream?MediaSourceId=mediasource_90427&Static=true&api_key=[REDACTED]","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:35:39.984Z] [INFO] [routing] candidate loaded | {"route":"server-direct-stream","index":0,"url":"http://[lan-host]:8095/videos/90427/stream?MediaSourceId=mediasource_90427&Static=true&api_key=[REDACTED]"}
+[2026-12-30T14:35:39.984Z] [INFO] [decoder] decoder_state dolbyVision=true dolbyProfile=0 dynamicRange=Dolby_Vision hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:35:41.485Z] [INFO] [decoder] decoder_state dolbyVision=true dolbyProfile=5 dynamicRange=Dolby_Vision hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:37:26.840Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:37:26.964Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/2888e8382ae65f5a1bcd0131d439c741/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:37:31.028Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/2888e8382ae65f5a1bcd0131d439c741/main_title.m2ts"}
+[2026-12-30T14:37:31.028Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:37:31.302Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:40:38.666Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:40:38.797Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/3619268e80681a44396c2949d4332aec/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:40:41.788Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/3619268e80681a44396c2949d4332aec/main_title.m2ts"}
+[2026-12-30T14:40:41.788Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:40:42.066Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:41:49.028Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:43:16.823Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:43:16.968Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/d3693b56e20cfdc636528002b9b68377/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:43:18.607Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/d3693b56e20cfdc636528002b9b68377/main_title.m2ts"}
+[2026-12-30T14:43:18.607Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:43:18.768Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:43:46.890Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:43:47.060Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/68f5c01445bd984010785a734cf5ed89/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:43:47.854Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/68f5c01445bd984010785a734cf5ed89/main_title.m2ts"}
+[2026-12-30T14:43:47.854Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:43:47.954Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:44:30.836Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:44:30.844Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/3a0276ea4d5ef4be4f3bfc529ca18cc8/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:44:33.279Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/3a0276ea4d5ef4be4f3bfc529ca18cc8/main_title.m2ts"}
+[2026-12-30T14:44:33.279Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:44:33.663Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:45:05.586Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:45:05.709Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/a2076bd7b6d576dc4fd9b16d3c5f7b55/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:45:08.080Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/a2076bd7b6d576dc4fd9b16d3c5f7b55/main_title.m2ts"}
+[2026-12-30T14:45:08.080Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:45:08.212Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:45:38.322Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T14:45:38.446Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/7b62333b4141d3e1b2c73ea16c03a290/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T14:45:40.419Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/7b62333b4141d3e1b2c73ea16c03a290/main_title.m2ts"}
+[2026-12-30T14:45:40.419Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:45:40.588Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T14:49:19.122Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:49:53.157Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:49:53.974Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:49:54.751Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T14:49:55.261Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T15:21:45.430Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:21:45.557Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:1699/stream/c3b43bb5aea7559e17ab1c5a02fd7adc/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:21:47.002Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:1699/stream/c3b43bb5aea7559e17ab1c5a02fd7adc/main_title.m2ts"}
+[2026-12-30T15:21:47.002Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:21:47.160Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+
+[5. mpv_host stderr Tail (87 lines)]
+[2026-12-30T14:36:16.371Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:37:30.252Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 3 is not set in estimate_timings_from_pts
+[2026-12-30T14:37:30.254Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 4 is not set in estimate_timings_from_pts
+[2026-12-30T14:37:30.254Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 5 is not set in estimate_timings_from_pts
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 3 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 4 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 5 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:37:31.023Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:37:42.984Z] [mpv:curl] Transferred a partial file, retrying (#1) from 134217728
+[2026-12-30T14:37:42.992Z] [mpv:curl] HTTP error 404
+[2026-12-30T14:37:42.994Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:40:41.742Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 5 is not set in estimate_timings_from_pts
+[2026-12-30T14:40:41.780Z] [mpv:ffmpeg/demuxer] mpegts: stream 0 : no PTS found at end of file, duration not set
+[2026-12-30T14:40:41.780Z] [mpv:ffmpeg/demuxer] mpegts: stream 4 : no PTS found at end of file, duration not set
+[2026-12-30T14:40:41.780Z] [mpv:ffmpeg/demuxer] mpegts: stream 8 : no PTS found at end of file, duration not set
+[2026-12-30T14:40:41.780Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 5 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:40:41.780Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:40:50.326Z] [mpv:curl] Transferred a partial file, retrying (#1) from 94371840
+[2026-12-30T14:40:50.331Z] [mpv:curl] HTTP error 404
+[2026-12-30T14:40:50.331Z] [mpv:ffmpeg/demuxer] mpegts: PES packet size mismatch
+[2026-12-30T14:40:50.331Z] [mpv:ffmpeg/demuxer] mpegts: Packet corrupt (stream = 1, dts = 54945600).
+[2026-12-30T14:40:50.340Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:43:24.002Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:43:47.067Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:43:47.074Z] [mpv:cplayer] Option af-remove: item label @entryway_night not found.
+[2026-12-30T14:43:47.082Z] [mpv:cplayer] Option af-remove: item label @entryway_dsp not found.
+[2026-12-30T14:43:53.496Z] [mpv:ffmpeg/video] hevc: Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[2026-12-30T14:43:53.496Z] [mpv:ffmpeg/video] hevc: Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[2026-12-30T14:44:01.904Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:44:42.239Z] [mpv:curl] Server returned nothing (no headers, no data), retrying (#1) from 37405290244
+[2026-12-30T14:44:42.242Z] [mpv:curl] HTTP error 404
+[2026-12-30T14:44:42.242Z] [mpv:ffmpeg/demuxer] mpegts: read_timestamp() failed in the middle
+[2026-12-30T14:44:42.242Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:44:42.246Z] [mpv:curl] HTTP error 404
+[2026-12-30T14:44:42.246Z] [mpv:ffmpeg/demuxer] mpegts: read_timestamp() failed in the middle
+[2026-12-30T14:45:28.020Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:45:38.449Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T14:45:38.452Z] [mpv:cplayer] Option af-remove: item label @entryway_night not found.
+[2026-12-30T14:45:38.457Z] [mpv:cplayer] Option af-remove: item label @entryway_dsp not found.
+[2026-12-30T14:45:39.982Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 7 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 8 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 9 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 10 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 11 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 12 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 13 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 14 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 15 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 16 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 17 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:39.983Z] [mpv:ffmpeg/demuxer] mpegts: start time for stream 18 is not set in estimate_timings_from_pts
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: stream 3 : no PTS found at end of file, duration not set
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: stream 4 : no PTS found at end of file, duration not set
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: stream 6 : no PTS found at end of file, duration not set
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 7 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 8 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 9 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 10 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 11 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 12 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 13 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 14 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 15 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 16 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 17 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] mpegts: Could not find codec parameters for stream 18 (Subtitle: hdmv_pgs_subtitle (pgssub) ([144][0][0][0] / 0x0090)): unspecified size
+[2026-12-30T14:45:40.414Z] [mpv:ffmpeg/demuxer] Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+[2026-12-30T14:46:22.731Z] [mpv:cplayer] Audio device underrun detected.
+[2026-12-30T14:47:34.540Z] [mpv:cplayer] Audio device underrun detected.
+[2026-12-30T14:48:06.719Z] [mpv:cplayer] Audio device underrun detected.
+[2026-12-30T14:48:30.320Z] [mpv:curl] Transferred a partial file, retrying (#1) from 4971863428
+[2026-12-30T14:48:30.323Z] [mpv:curl] HTTP error 404
+[2026-12-30T14:48:30.336Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:21:59.149Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+
+[6. startup.log Tail (0 lines)]
+(no startup.log entries found)
