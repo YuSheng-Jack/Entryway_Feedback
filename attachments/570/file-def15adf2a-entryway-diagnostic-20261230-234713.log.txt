@@ -1,0 +1,77 @@
+====================================================================
+Entryway Diagnostic Report (Auto-Sanitized)
+Generated At : 2026-12-30T15:47:16.955Z
+Privacy Note : Account tokens, API keys, cookies, domains, and public IPs are automatically redacted.
+====================================================================
+
+[1. Environment Summary]
+appVersion      : 1.0.8
+os              : win32 x64 (release=10.0.26200)
+osVersion       : Windows 11 Home China
+electron        : 43.4.0
+chrome          : 150.0.7871.224
+node            : 24.18.1
+isPackaged      : true
+displayHdr      : hdrEnabled=true, advancedColorSupported=true, sdrWhiteLevelNits=280, monitorName=HX270Q
+
+[2. Playback & Network Settings Summary]
+vo / hwdec      : vo=gpu-next, hardwareDecode=auto, d3d11Adapter=auto
+hdrPolicy       : hdrOutputMode=auto, toneMapping=auto, computePeak=auto, hdrSubtitleBrightness=100, sdrToHdr=false
+proxy           : proxyEnabled=false, proxyUrl=(none)
+externalMpv     : enabled=false, useSystemProxy=false, verifyTls=true, customMpvConf=false
+shaders         : anime4kPreset=off, customGlslCount=0
+audio           : channels=auto-safe, downmix=false, exclusive=false, streamSilence=false, passthrough=false (none)
+preload         : detailPreload=false, preloadNextEpisode=false
+servers         : 1 configured
+  - #1 type=emby active=true isLan=true version=4.10.2.0 url=http://[lan-host]:8095/
+
+[3. Active Host & Playback Snapshot]
+mpvHost         : running=true, ready=true, kernel=stable, vo=gpu-next, mpvVersion=mpv v0.42.0-248-g97f1d5071, generation=15, pendingRequests=0
+playback        : status=idle, routeKind=none, dynamicRange=none
+
+[4. Recent Playback & Routing Diagnostic Logs (24 entries)]
+[2026-12-30T15:43:20.693Z] [INFO] [network] applied proxy settings | {"proxyEnabled":false,"hasProxyUrl":false}
+[2026-12-30T15:44:08.634Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":3,"routes":["disc-remote-stream","hls-compatible","refreshable-static-direct"],"payloadKinds":["file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"iso","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:44:08.748Z] [INFO] [network] attempting candidate route | {"route":"disc-remote-stream","index":0,"total":3,"url":"http://[lan-host]:9977/stream/b6a06da19ffbb7ae19c7c48c29cc8ee3/main_title.m2ts","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:44:10.726Z] [INFO] [routing] candidate loaded | {"route":"disc-remote-stream","index":0,"url":"http://[lan-host]:9977/stream/b6a06da19ffbb7ae19c7c48c29cc8ee3/main_title.m2ts"}
+[2026-12-30T15:44:10.726Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:44:10.836Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=HDR10 hdrOutput=true displayHdr=true vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=disc-remote-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:44:47.644Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":4,"routes":["server-direct-stream","refreshable-static-direct","hls-compatible","emby-original-direct"],"payloadKinds":["file","file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"mp4","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:44:47.658Z] [INFO] [network] attempting candidate route | {"route":"server-direct-stream","index":0,"total":4,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:44:50.082Z] [INFO] [routing] candidate loaded | {"route":"server-direct-stream","index":0,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]"}
+[2026-12-30T15:44:50.082Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:45:02.995Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":4,"routes":["server-direct-stream","refreshable-static-direct","hls-compatible","emby-original-direct"],"payloadKinds":["file","file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"mp4","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:45:03.004Z] [INFO] [network] attempting candidate route | {"route":"server-direct-stream","index":0,"total":4,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:45:04.609Z] [INFO] [routing] candidate loaded | {"route":"server-direct-stream","index":0,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]"}
+[2026-12-30T15:45:04.609Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:45:05.458Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:46:10.679Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":4,"routes":["server-direct-stream","refreshable-static-direct","hls-compatible","emby-original-direct"],"payloadKinds":["file","file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"mp4","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:46:10.688Z] [INFO] [network] attempting candidate route | {"route":"server-direct-stream","index":0,"total":4,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:46:11.940Z] [INFO] [routing] candidate loaded | {"route":"server-direct-stream","index":0,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]"}
+[2026-12-30T15:46:11.940Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:46:15.090Z] [INFO] [routing] route candidates prepared | {"serverType":"emby","count":4,"routes":["server-direct-stream","refreshable-static-direct","hls-compatible","emby-original-direct"],"payloadKinds":["file","file","manifest","file"],"isStrm":true,"isRemoteHttp":true,"prefersHls":true,"container":"mp4","hasPreload":false,"externalMpv":false}
+[2026-12-30T15:46:15.098Z] [INFO] [network] attempting candidate route | {"route":"server-direct-stream","index":0,"total":4,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]","isLan":true,"isHttps":false,"proxyMode":"lan-bypass","tlsVerify":"no"}
+[2026-12-30T15:46:16.133Z] [INFO] [routing] candidate loaded | {"route":"server-direct-stream","index":0,"url":"http://[lan-host]:8095/videos/73724/stream?MediaSourceId=mediasource_73724&Static=true&api_key=[REDACTED]"}
+[2026-12-30T15:46:16.133Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=pending mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+[2026-12-30T15:46:16.499Z] [INFO] [decoder] decoder_state dolbyVision=false dolbyProfile=0 dynamicRange=SDR hdrOutput=false displayHdr=false vo=gpu-next requested=auto-safe actual=d3d11va mode=auto interop=auto route=server-direct-stream sdrToHdr=off anime4k=off
+
+[5. mpv_host stderr Tail (16 lines)]
+[2026-12-30T15:44:17.586Z] [mpv:curl] Transferred a partial file, retrying (#1) from 71303168
+[2026-12-30T15:44:17.591Z] [mpv:curl] HTTP error 404
+[2026-12-30T15:44:17.593Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:45:00.638Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:45:03.012Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:45:03.022Z] [mpv:cplayer] Option af-remove: item label @entryway_night not found.
+[2026-12-30T15:45:03.031Z] [mpv:cplayer] Option af-remove: item label @entryway_dsp not found.
+[2026-12-30T15:45:30.327Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:46:10.694Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:46:10.699Z] [mpv:cplayer] Option af-remove: item label @entryway_night not found.
+[2026-12-30T15:46:10.708Z] [mpv:cplayer] Option af-remove: item label @entryway_dsp not found.
+[2026-12-30T15:46:12.972Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:46:15.103Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+[2026-12-30T15:46:15.108Z] [mpv:cplayer] Option af-remove: item label @entryway_night not found.
+[2026-12-30T15:46:15.119Z] [mpv:cplayer] Option af-remove: item label @entryway_dsp not found.
+[2026-12-30T15:46:50.415Z] [mpv:cplayer] Option vf-remove: item label @entryway_fi not found.
+
+[6. startup.log Tail (0 lines)]
+(no startup.log entries found)
